@@ -1,0 +1,98 @@
+{
+  "name": "foot_color",
+  "base": "foot",
+  "variant": "color",
+  "title": "Human Foot",
+  "caption": "A rotational X-ray scan of a foot. Dense bones stand out clearly inside the softer tissue around them.",
+  "category": "Medical",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 24.6
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 28.3
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 27.6
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 201.9
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 150.1
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 100.0
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 21.4
+    }
+  },
+  "started": "2026-12-01 23:13:05",
+  "dims": [
+    256,
+    256,
+    256
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 40.0,
+  "opacity_hi": 254.501953125,
+  "air_level": 4.28445547310825,
+  "opacity_source": "colour bands (library_config.py)",
+  "legend": [
+    {
+      "label": "skin & soft tissue",
+      "color": "#f27366",
+      "start": 40.0
+    },
+    {
+      "label": "bone",
+      "color": "#ffd973",
+      "start": 100.0
+    },
+    {
+      "label": "densest bone",
+      "color": "#99e6ff",
+      "start": 215.0
+    }
+  ],
+  "dims3d": [
+    256,
+    256,
+    256
+  ],
+  "object_bounds": [
+    30.0,
+    250.0,
+    0.0,
+    239.0,
+    0.0,
+    246.0
+  ],
+  "seconds_total": 554.3,
+  "finished": "2026-12-01 23:22:20",
+  "ok": true
+}

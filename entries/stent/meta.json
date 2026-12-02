@@ -1,0 +1,81 @@
+{
+  "name": "stent",
+  "base": "stent",
+  "variant": "gray",
+  "title": "Abdomen with an Aortic Stent",
+  "caption": "A CT scan of the abdomen and pelvis. A metal mesh tube (stent) inside the main artery shows up as a bright structure.",
+  "category": "Medical",
+  "spacing": [
+    0.8398,
+    0.8398,
+    3.2
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 37.5
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 26.1
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 26.1
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 190.9
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 171.2
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 78.9
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 31.8
+    }
+  },
+  "started": "2026-12-01 21:29:29",
+  "dims": [
+    512,
+    512,
+    174
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    4095.0
+  ],
+  "opacity_lo": 503.876953125,
+  "opacity_hi": 1783.564453125,
+  "air_level": 36.40197257439788,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    320,
+    320,
+    109
+  ],
+  "object_bounds": [
+    14.79805517539978,
+    429.1375949707031,
+    57.84631869659424,
+    392.8156042541504,
+    0.0002767999889329076,
+    553.59970703125
+  ],
+  "seconds_total": 563.1,
+  "finished": "2026-12-01 21:38:53",
+  "ok": true
+}

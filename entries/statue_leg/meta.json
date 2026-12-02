@@ -1,0 +1,81 @@
+{
+  "name": "statue_leg",
+  "base": "statue_leg",
+  "variant": "gray",
+  "title": "Leg of a Bronze Statue",
+  "caption": "A CT scan of the leg of a bronze statue. X-rays show the metal from the inside, something no photo can.",
+  "category": "Objects",
+  "spacing": [
+    1,
+    1,
+    4
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 93,
+      "seconds": 19.8
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 20.3
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 20.4
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 332.3
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 316.4
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 151.3
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 20.8
+    }
+  },
+  "started": "2026-12-01 20:19:32",
+  "dims": [
+    341,
+    341,
+    93
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    250.0
+  ],
+  "opacity_lo": 72.75390625,
+  "opacity_hi": 234.86328125,
+  "air_level": 1.5729870068436287,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    320,
+    320,
+    87
+  ],
+  "object_bounds": [
+    0.00016999999934341758,
+    157.7429656982422,
+    69.27909851074219,
+    282.4450378417969,
+    0.00018400000408291817,
+    367.99981689453125
+  ],
+  "seconds_total": 881.7,
+  "finished": "2026-12-01 20:34:14",
+  "ok": true
+}

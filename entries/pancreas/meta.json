@@ -1,0 +1,81 @@
+{
+  "name": "pancreas",
+  "base": "pancreas",
+  "variant": "gray",
+  "title": "Abdomen (Contrast CT)",
+  "caption": "A contrast-enhanced abdominal CT from a National Institutes of Health study, showing organs, spine and ribs.",
+  "category": "Medical",
+  "spacing": [
+    1.16,
+    1.0,
+    1.0
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 28.3
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 27.3
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 39.7
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 163.5
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 140.0
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 64.5
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 27.7
+    }
+  },
+  "started": "2026-12-01 21:39:09",
+  "dims": [
+    240,
+    512,
+    512
+  ],
+  "array": "ImageFile",
+  "range": [
+    -1024.0,
+    2421.0
+  ],
+  "opacity_lo": -492.447265625,
+  "opacity_hi": 637.943359375,
+  "air_level": -974.0562975169902,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    150,
+    320,
+    320
+  ],
+  "object_bounds": [
+    0.00013862000050721688,
+    277.2398583984375,
+    128.15060424804688,
+    480.56402587890625,
+    0.00025549999554641545,
+    510.999755859375
+  ],
+  "seconds_total": 491.6,
+  "finished": "2026-12-01 21:47:21",
+  "ok": true
+}

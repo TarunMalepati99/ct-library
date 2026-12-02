@@ -1,0 +1,81 @@
+{
+  "name": "bonsai",
+  "base": "bonsai",
+  "variant": "gray",
+  "title": "Bonsai Tree",
+  "caption": "A CT scan of a small bonsai tree: trunk, branches and the pot of soil it grows in.",
+  "category": "Nature",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 25.0
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 24.8
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 23.6
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 196.9
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 166.5
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 103.8
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 15.8
+    }
+  },
+  "started": "2026-12-01 21:14:25",
+  "dims": [
+    256,
+    256,
+    256
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 78.193359375,
+  "opacity_hi": 232.587890625,
+  "air_level": 3.901992605730022,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    256,
+    256,
+    256
+  ],
+  "object_bounds": [
+    40.0,
+    202.0,
+    0.0,
+    227.0,
+    19.0,
+    255.0
+  ],
+  "seconds_total": 556.9,
+  "finished": "2026-12-01 21:23:42",
+  "ok": true
+}

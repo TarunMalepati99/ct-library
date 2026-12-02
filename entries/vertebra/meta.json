@@ -1,0 +1,81 @@
+{
+  "name": "vertebra",
+  "base": "vertebra",
+  "variant": "gray",
+  "title": "Head Blood Vessels (Angiography)",
+  "caption": "A rotational angiography scan of a head with an aneurysm. Only the blood vessels filled with contrast dye are visible.",
+  "category": "Medical",
+  "spacing": [
+    0.1953,
+    0.1953,
+    0.1953
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 42.8
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 46.5
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 47.6
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 162.2
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 159.2
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 65.3
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 45.6
+    }
+  },
+  "started": "2026-12-01 22:38:33",
+  "dims": [
+    512,
+    512,
+    512
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    3000.0
+  ],
+  "opacity_lo": 181.640625,
+  "opacity_hi": 744.140625,
+  "air_level": 15.067841441420667,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    320,
+    320,
+    320
+  ],
+  "object_bounds": [
+    4.9899149130214936e-05,
+    99.79825231933594,
+    4.9899149130214936e-05,
+    99.79825231933594,
+    4.9899149130214936e-05,
+    99.79825231933594
+  ],
+  "seconds_total": 570.2,
+  "finished": "2026-12-01 22:48:03",
+  "ok": true
+}

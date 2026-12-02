@@ -1,0 +1,93 @@
+{
+  "name": "carp_color",
+  "base": "carp",
+  "variant": "color",
+  "title": "Carp Fish",
+  "caption": "A CT scan of a carp. Its spine, ribs and fine fin bones appear inside the outline of its body.",
+  "category": "Nature",
+  "spacing": [
+    0.78125,
+    0.390625,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 22.6
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 25.4
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 24.8
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 111.5
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 97.9
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 53.6
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 10.6
+    }
+  },
+  "started": "2026-12-01 23:47:19",
+  "dims": [
+    256,
+    256,
+    512
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    2871.0
+  ],
+  "opacity_lo": 940.0,
+  "opacity_hi": 1710.263671875,
+  "air_level": 42.94713191853775,
+  "opacity_source": "colour bands (library_config.py)",
+  "legend": [
+    {
+      "label": "flesh & skin",
+      "color": "#ff8c80",
+      "start": 940.0
+    },
+    {
+      "label": "bone",
+      "color": "#fff2cc",
+      "start": 1170.0
+    }
+  ],
+  "dims3d": [
+    160,
+    160,
+    320
+  ],
+  "object_bounds": [
+    22.55314290523529,
+    176.66560411453247,
+    8.144204318523407,
+    85.200434923172,
+    8.009652137756348,
+    482.1659240722656
+  ],
+  "seconds_total": 346.9,
+  "finished": "2026-12-01 23:53:06",
+  "ok": true
+}

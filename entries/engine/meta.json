@@ -1,0 +1,81 @@
+{
+  "name": "engine",
+  "base": "engine",
+  "variant": "gray",
+  "title": "Engine Block",
+  "caption": "A CT scan of two cylinders of an engine block, showing the metal parts hidden inside.",
+  "category": "Objects",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 23.7
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 22.2
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 22.3
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 223.6
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 181.6
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 78.2
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 40.5
+    }
+  },
+  "started": "2026-12-01 20:02:18",
+  "dims": [
+    256,
+    256,
+    128
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 71.220703125,
+  "opacity_hi": 254.501953125,
+  "air_level": 3.996261817818867,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    256,
+    256,
+    128
+  ],
+  "object_bounds": [
+    62.0,
+    201.0,
+    25.0,
+    221.0,
+    0.0,
+    107.0
+  ],
+  "seconds_total": 592.5,
+  "finished": "2026-12-01 20:12:11",
+  "ok": true
+}

@@ -1,0 +1,103 @@
+{
+  "name": "backpack_color",
+  "base": "backpack",
+  "variant": "color",
+  "title": "Packed Backpack",
+  "caption": "A CT scan of a backpack full of items, like an airport security scanner but in full 3D.",
+  "category": "Objects",
+  "spacing": [
+    0.9766,
+    0.9766,
+    1.25
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 36.1
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 28.8
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 29.1
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 226.6
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 182.0
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 110.4
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 15.7
+    }
+  },
+  "started": "2026-12-02 00:03:25",
+  "dims": [
+    512,
+    512,
+    373
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    4071.0
+  ],
+  "opacity_lo": 760.0,
+  "opacity_hi": 4063.048828125,
+  "air_level": 46.073174617060424,
+  "opacity_source": "colour bands (library_config.py)",
+  "legend": [
+    {
+      "label": "fabric & soft items",
+      "color": "#598cff",
+      "start": 760.0
+    },
+    {
+      "label": "plastics",
+      "color": "#59f28c",
+      "start": 1360.0
+    },
+    {
+      "label": "metal",
+      "color": "#ff9933",
+      "start": 2300.0
+    },
+    {
+      "label": "densest metal",
+      "color": "#ffffff",
+      "start": 4000.0
+    }
+  ],
+  "dims3d": [
+    320,
+    320,
+    233
+  ],
+  "object_bounds": [
+    28.159364139175416,
+    495.9135638244629,
+    90.73517939147949,
+    450.546100793457,
+    0.0002325000059499871,
+    464.99977111816406
+  ],
+  "seconds_total": 629.4,
+  "finished": "2026-12-02 00:13:55",
+  "ok": true
+}

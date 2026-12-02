@@ -1,0 +1,81 @@
+{
+  "name": "aneurism",
+  "base": "aneurism",
+  "variant": "gray",
+  "title": "Brain Arteries with an Aneurysm",
+  "caption": "Contrast dye makes the arteries of half a head visible to X-rays, including a bulging weak spot called an aneurysm.",
+  "category": "Medical",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 22.8
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 22.0
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 22.8
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 221.4
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 177.9
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 101.2
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 12.9
+    }
+  },
+  "started": "2026-12-01 21:04:28",
+  "dims": [
+    256,
+    256,
+    256
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 110.068359375,
+  "opacity_hi": 254.501953125,
+  "air_level": 0.6964386911667684,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    256,
+    256,
+    256
+  ],
+  "object_bounds": [
+    57.0,
+    233.0,
+    24.0,
+    238.0,
+    8.0,
+    234.0
+  ],
+  "seconds_total": 581.4,
+  "finished": "2026-12-01 21:14:10",
+  "ok": true
+}

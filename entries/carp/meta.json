@@ -1,0 +1,81 @@
+{
+  "name": "carp",
+  "base": "carp",
+  "variant": "gray",
+  "title": "Carp Fish",
+  "caption": "A CT scan of a carp. Its spine, ribs and fine fin bones appear inside the outline of its body.",
+  "category": "Nature",
+  "spacing": [
+    0.78125,
+    0.390625,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 22.6
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 25.5
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 25.2
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 94.8
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 89.2
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 45.0
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 13.9
+    }
+  },
+  "started": "2026-12-01 21:23:58",
+  "dims": [
+    256,
+    256,
+    512
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    2871.0
+  ],
+  "opacity_lo": 566.349609375,
+  "opacity_hi": 1710.263671875,
+  "air_level": 42.94713191853775,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    160,
+    160,
+    320
+  ],
+  "object_bounds": [
+    22.55314290523529,
+    176.66560411453247,
+    8.144204318523407,
+    85.82690954208374,
+    6.407772541046143,
+    499.7865905761719
+  ],
+  "seconds_total": 316.6,
+  "finished": "2026-12-01 21:29:14",
+  "ok": true
+}

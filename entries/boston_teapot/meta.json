@@ -1,0 +1,81 @@
+{
+  "name": "boston_teapot",
+  "base": "boston_teapot",
+  "variant": "gray",
+  "title": "Teapot with a Lobster Inside",
+  "caption": "The SIGGRAPH 1989 teapot with a small lobster hidden inside. From the outside it is just a teapot.",
+  "category": "Objects",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 23.4
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 21.6
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 21.3
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 282.3
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 235.9
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 100.9
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 46.9
+    }
+  },
+  "started": "2026-12-01 20:34:29",
+  "dims": [
+    256,
+    256,
+    178
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 40.341796875,
+  "opacity_hi": 135.966796875,
+  "air_level": 2.5421065414061017,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    256,
+    256,
+    178
+  ],
+  "object_bounds": [
+    2.0,
+    253.0,
+    58.0,
+    253.0,
+    2.0,
+    175.0
+  ],
+  "seconds_total": 732.7,
+  "finished": "2026-12-01 20:46:41",
+  "ok": true
+}

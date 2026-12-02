@@ -1,0 +1,93 @@
+{
+  "name": "tooth_color",
+  "base": "tooth",
+  "variant": "color",
+  "title": "Human Tooth",
+  "caption": "A CT scan of a tooth: hard white enamel on top, softer dentin below, and the dark pulp chamber and root canals inside.",
+  "category": "Medical",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 19.6
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 94,
+      "seconds": 16.2
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 103,
+      "seconds": 17.5
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 97.3
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 75.9
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 49.5
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 18.0
+    }
+  },
+  "started": "2026-12-01 22:59:26",
+  "dims": [
+    103,
+    94,
+    161
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 140.0,
+  "opacity_hi": 245.537109375,
+  "air_level": 79.28506919650435,
+  "opacity_source": "colour bands (library_config.py)",
+  "legend": [
+    {
+      "label": "dentin (inner tooth)",
+      "color": "#fab84c",
+      "start": 140.0
+    },
+    {
+      "label": "enamel (hard outer layer)",
+      "color": "#8cd9ff",
+      "start": 205.0
+    }
+  ],
+  "dims3d": [
+    103,
+    94,
+    161
+  ],
+  "object_bounds": [
+    8.0,
+    94.0,
+    8.0,
+    85.0,
+    4.0,
+    158.0
+  ],
+  "seconds_total": 294.4,
+  "finished": "2026-12-01 23:04:20",
+  "ok": true
+}

@@ -1,0 +1,81 @@
+{
+  "name": "lobster",
+  "base": "lobster",
+  "variant": "gray",
+  "title": "Lobster in Resin",
+  "caption": "A lobster preserved in a block of resin. CT reveals its shell, claws and legs in fine detail.",
+  "category": "Nature",
+  "spacing": [
+    1,
+    1,
+    1.4
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 56,
+      "seconds": 12.5
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 19.7
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 19.7
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 329.6
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 274.8
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 142.9
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 21.7
+    }
+  },
+  "started": "2026-12-01 19:48:21",
+  "dims": [
+    301,
+    324,
+    56
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 60.263671875,
+  "opacity_hi": 211.669921875,
+  "air_level": 9.72005548741128,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    297,
+    320,
+    55
+  ],
+  "object_bounds": [
+    21.283912658691406,
+    251.35125732421875,
+    26.326154708862305,
+    259.2099304199219,
+    2.8518873691558837,
+    69.87034149169921
+  ],
+  "seconds_total": 821.3,
+  "finished": "2026-12-01 20:02:03",
+  "ok": true
+}

@@ -1,0 +1,81 @@
+{
+  "name": "backpack",
+  "base": "backpack",
+  "variant": "gray",
+  "title": "Packed Backpack",
+  "caption": "A CT scan of a backpack full of items, like an airport security scanner but in full 3D.",
+  "category": "Objects",
+  "spacing": [
+    0.9766,
+    0.9766,
+    1.25
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 36.6
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 28.8
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 28.7
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 222.5
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 181.9
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 98.6
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 18.1
+    }
+  },
+  "started": "2026-12-01 21:53:48",
+  "dims": [
+    512,
+    512,
+    373
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    4071.0
+  ],
+  "opacity_lo": 755.361328125,
+  "opacity_hi": 4063.048828125,
+  "air_level": 46.073174617060424,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    320,
+    320,
+    233
+  ],
+  "object_bounds": [
+    28.159364139175416,
+    495.9135638244629,
+    90.73517939147949,
+    450.546100793457,
+    0.0002325000059499871,
+    464.99977111816406
+  ],
+  "seconds_total": 615.8,
+  "finished": "2026-12-01 22:04:04",
+  "ok": true
+}

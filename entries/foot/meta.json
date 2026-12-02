@@ -1,0 +1,81 @@
+{
+  "name": "foot",
+  "base": "foot",
+  "variant": "gray",
+  "title": "Human Foot",
+  "caption": "A rotational X-ray scan of a foot. Dense bones stand out clearly inside the softer tissue around them.",
+  "category": "Medical",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 24.3
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 26.3
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 25.5
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 195.5
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 148.9
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 89.2
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 20.8
+    }
+  },
+  "started": "2026-12-01 20:46:58",
+  "dims": [
+    256,
+    256,
+    256
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 37.353515625,
+  "opacity_hi": 254.501953125,
+  "air_level": 4.28445547310825,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    256,
+    256,
+    256
+  ],
+  "object_bounds": [
+    27.0,
+    250.0,
+    0.0,
+    239.0,
+    0.0,
+    247.0
+  ],
+  "seconds_total": 530.9,
+  "finished": "2026-12-01 20:55:49",
+  "ok": true
+}

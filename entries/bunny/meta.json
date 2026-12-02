@@ -1,0 +1,81 @@
+{
+  "name": "bunny",
+  "base": "bunny",
+  "variant": "gray",
+  "title": "Stanford Bunny",
+  "caption": "A CT scan of the Stanford Bunny, one of the most famous test objects in computer graphics.",
+  "category": "Objects",
+  "spacing": [
+    0.337891,
+    0.337891,
+    0.5
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 35.4
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 27.9
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 27.9
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 74.0
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 60.7
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 81.1
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 47.3
+    }
+  },
+  "started": "2026-12-01 21:47:37",
+  "dims": [
+    512,
+    512,
+    361
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    63536.0
+  ],
+  "opacity_lo": 4095.09375,
+  "opacity_hi": 63411.90625,
+  "air_level": 256.58941014284886,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    320,
+    320,
+    226
+  ],
+  "object_bounds": [
+    8.633114899517386e-05,
+    172.66221850708007,
+    8.633114899517386e-05,
+    172.66221850708007,
+    9.000000136438757e-05,
+    179.99990844726562
+  ],
+  "seconds_total": 354.9,
+  "finished": "2026-12-01 21:53:32",
+  "ok": true
+}

@@ -1,0 +1,98 @@
+{
+  "name": "vis_male_color",
+  "base": "vis_male",
+  "variant": "color",
+  "title": "Human Head (Visible Male)",
+  "caption": "A CT scan of a man's head. Skin, skull and the air spaces of the sinuses all show up at different densities.",
+  "category": "Medical",
+  "spacing": [
+    1.57774,
+    0.995861,
+    1.00797
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 21.1
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 21.5
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 24.4
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 172.5
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 137.4
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 81.3
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 34.7
+    }
+  },
+  "started": "2026-12-01 23:04:36",
+  "dims": [
+    128,
+    256,
+    256
+  ],
+  "array": "ImageFile",
+  "range": [
+    1.0,
+    254.0
+  ],
+  "opacity_lo": 45.0,
+  "opacity_hi": 156.654296875,
+  "air_level": 6.570678881492084,
+  "opacity_source": "colour bands (library_config.py)",
+  "legend": [
+    {
+      "label": "skin & soft tissue",
+      "color": "#f28c73",
+      "start": 45.0
+    },
+    {
+      "label": "thin / spongy bone",
+      "color": "#ffd966",
+      "start": 88.0
+    },
+    {
+      "label": "dense bone",
+      "color": "#fffff2",
+      "start": 130.0
+    }
+  ],
+  "dims3d": [
+    128,
+    256,
+    256
+  ],
+  "object_bounds": [
+    3.15548,
+    197.2175,
+    8.962749,
+    251.952833,
+    4.03188,
+    255.01641
+  ],
+  "seconds_total": 493.3,
+  "finished": "2026-12-01 23:12:49",
+  "ok": true
+}

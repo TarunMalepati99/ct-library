@@ -1,0 +1,81 @@
+{
+  "name": "prone",
+  "base": "prone",
+  "variant": "gray",
+  "title": "Abdomen, Lying Face-Down",
+  "caption": "A CT scan of the abdomen taken with the patient lying on their stomach, showing the organs and the spine.",
+  "category": "Medical",
+  "spacing": [
+    0.625,
+    0.625,
+    1.0
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 40.2
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 40.4
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 40.3
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 162.8
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 160.5
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 70.8
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 36.9
+    }
+  },
+  "started": "2026-12-01 22:18:13",
+  "dims": [
+    512,
+    512,
+    463
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    3496.0
+  ],
+  "opacity_lo": 539.421875,
+  "opacity_hi": 1864.078125,
+  "air_level": 60.51323501792491,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    320,
+    320,
+    289
+  ],
+  "object_bounds": [
+    0.00015968749721650966,
+    319.3748474121094,
+    0.00015968749721650966,
+    287.3372459411621,
+    0.00023099999816622585,
+    461.999755859375
+  ],
+  "seconds_total": 552.7,
+  "finished": "2026-12-01 22:27:26",
+  "ok": true
+}

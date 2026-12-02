@@ -1,0 +1,98 @@
+{
+  "name": "engine_color",
+  "base": "engine",
+  "variant": "color",
+  "title": "Engine Block",
+  "caption": "A CT scan of two cylinders of an engine block, showing the metal parts hidden inside.",
+  "category": "Objects",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 23.2
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 22.9
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 23.0
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 240.3
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 183.9
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 100.0
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 37.1
+    }
+  },
+  "started": "2026-12-01 23:36:30",
+  "dims": [
+    256,
+    256,
+    128
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 115.0,
+  "opacity_hi": 254.501953125,
+  "air_level": 3.996261817818867,
+  "opacity_source": "colour bands (library_config.py)",
+  "legend": [
+    {
+      "label": "aluminium engine block",
+      "color": "#5999ff",
+      "start": 115.0
+    },
+    {
+      "label": "denser metal parts",
+      "color": "#ff9926",
+      "start": 165.0
+    },
+    {
+      "label": "densest metal",
+      "color": "#ffffd9",
+      "start": 245.0
+    }
+  ],
+  "dims3d": [
+    256,
+    256,
+    128
+  ],
+  "object_bounds": [
+    63.0,
+    201.0,
+    25.0,
+    221.0,
+    0.0,
+    107.0
+  ],
+  "seconds_total": 630.9,
+  "finished": "2026-12-01 23:47:01",
+  "ok": true
+}

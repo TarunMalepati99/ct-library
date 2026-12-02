@@ -1,0 +1,81 @@
+{
+  "name": "tooth",
+  "base": "tooth",
+  "variant": "gray",
+  "title": "Human Tooth",
+  "caption": "A CT scan of a tooth: hard white enamel on top, softer dentin below, and the dark pulp chamber and root canals inside.",
+  "category": "Medical",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 19.4
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 94,
+      "seconds": 16.0
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 103,
+      "seconds": 17.4
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 98.3
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 77.6
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 44.9
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 17.4
+    }
+  },
+  "started": "2026-12-01 19:43:14",
+  "dims": [
+    103,
+    94,
+    161
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 127.998046875,
+  "opacity_hi": 245.537109375,
+  "air_level": 79.28506919650435,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    103,
+    94,
+    161
+  ],
+  "object_bounds": [
+    8.0,
+    95.0,
+    8.0,
+    85.0,
+    4.0,
+    158.0
+  ],
+  "seconds_total": 291.4,
+  "finished": "2026-12-01 19:48:05",
+  "ok": true
+}

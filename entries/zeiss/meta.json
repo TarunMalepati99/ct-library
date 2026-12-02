@@ -1,0 +1,81 @@
+{
+  "name": "zeiss",
+  "base": "zeiss",
+  "variant": "gray",
+  "title": "Car Part",
+  "caption": "An industrial CT scan of a car part, reconstructed from X-ray projections to check it for hidden flaws.",
+  "category": "Objects",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 53.0
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 47.8
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 47.6
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 200.5
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 180.4
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 90.9
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 22.8
+    }
+  },
+  "started": "2026-12-01 22:48:21",
+  "dims": [
+    680,
+    680,
+    680
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    224.0
+  ],
+  "opacity_lo": 75.6875,
+  "opacity_hi": 200.8125,
+  "air_level": 3.377563528394976,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    320,
+    320,
+    320
+  ],
+  "object_bounds": [
+    0.0003394999948795885,
+    615.1439208984375,
+    0.0003394999948795885,
+    678.9996337890625,
+    12.771486282348633,
+    613.015380859375
+  ],
+  "seconds_total": 643.8,
+  "finished": "2026-12-01 22:59:05",
+  "ok": true
+}

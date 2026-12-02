@@ -1,0 +1,81 @@
+{
+  "name": "vis_male",
+  "base": "vis_male",
+  "variant": "gray",
+  "title": "Human Head (Visible Male)",
+  "caption": "A CT scan of a man's head. Skin, skull and the air spaces of the sinuses all show up at different densities.",
+  "category": "Medical",
+  "spacing": [
+    1.57774,
+    0.995861,
+    1.00797
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 21.2
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 21.3
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 24.0
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 139.2
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 124.9
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 51.8
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 25.8
+    }
+  },
+  "started": "2026-12-01 20:12:27",
+  "dims": [
+    128,
+    256,
+    256
+  ],
+  "array": "ImageFile",
+  "range": [
+    1.0,
+    254.0
+  ],
+  "opacity_lo": 40.037109375,
+  "opacity_hi": 156.654296875,
+  "air_level": 6.570678881492084,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    128,
+    256,
+    256
+  ],
+  "object_bounds": [
+    3.15548,
+    197.2175,
+    8.962749,
+    251.952833,
+    3.02391,
+    255.01641
+  ],
+  "seconds_total": 408.7,
+  "finished": "2026-12-01 20:19:16",
+  "ok": true
+}

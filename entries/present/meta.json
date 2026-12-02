@@ -1,0 +1,81 @@
+{
+  "name": "present",
+  "base": "present",
+  "variant": "gray",
+  "title": "Christmas Present",
+  "caption": "An industrial CT scan of a wrapped present. What is inside the box?",
+  "category": "Objects",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 36.0
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 31.6
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 31.7
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 305.0
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 243.0
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 139.5
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 29.8
+    }
+  },
+  "started": "2026-12-01 22:04:20",
+  "dims": [
+    492,
+    492,
+    442
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    4095.0
+  ],
+  "opacity_lo": 455.888671875,
+  "opacity_hi": 4087.001953125,
+  "air_level": 39.064308504772804,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    320,
+    320,
+    287
+  ],
+  "object_bounds": [
+    64.64595031738281,
+    427.89324951171875,
+    60.02840042114258,
+    420.19732666015625,
+    44.71696090698242,
+    413.24456787109375
+  ],
+  "seconds_total": 817.2,
+  "finished": "2026-12-01 22:17:57",
+  "ok": true
+}

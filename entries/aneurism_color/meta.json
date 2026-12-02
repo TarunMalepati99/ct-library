@@ -1,0 +1,93 @@
+{
+  "name": "aneurism_color",
+  "base": "aneurism",
+  "variant": "color",
+  "title": "Brain Arteries with an Aneurysm",
+  "caption": "Contrast dye makes the arteries of half a head visible to X-rays, including a bulging weak spot called an aneurysm.",
+  "category": "Medical",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 23.9
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 23.2
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 22.9
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 223.8
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 179.4
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 101.0
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 14.3
+    }
+  },
+  "started": "2026-12-01 23:53:21",
+  "dims": [
+    256,
+    256,
+    256
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 90.0,
+  "opacity_hi": 254.501953125,
+  "air_level": 0.6964386911667684,
+  "opacity_source": "colour bands (library_config.py)",
+  "legend": [
+    {
+      "label": "smaller blood vessels",
+      "color": "#f23333",
+      "start": 90.0
+    },
+    {
+      "label": "strongest contrast (aneurysm & big arteries)",
+      "color": "#ffd940",
+      "start": 245.0
+    }
+  ],
+  "dims3d": [
+    256,
+    256,
+    256
+  ],
+  "object_bounds": [
+    57.0,
+    233.0,
+    24.0,
+    238.0,
+    8.0,
+    234.0
+  ],
+  "seconds_total": 588.8,
+  "finished": "2026-12-02 00:03:10",
+  "ok": true
+}

@@ -1,0 +1,81 @@
+{
+  "name": "christmas_tree",
+  "base": "christmas_tree",
+  "variant": "gray",
+  "title": "Christmas Tree",
+  "caption": "A real Christmas tree scanned in a hospital CT scanner in Vienna, with every branch and needle cluster visible.",
+  "category": "Nature",
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 37.1
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 34.5
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 34.8
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 218.6
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 180.8
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 117.8
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 10.8
+    }
+  },
+  "started": "2026-12-01 22:27:42",
+  "dims": [
+    512,
+    499,
+    512
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    4089.0
+  ],
+  "opacity_lo": 487.166015625,
+  "opacity_hi": 2292.076171875,
+  "air_level": 26.770363205707916,
+  "opacity_source": "auto (Otsu histogram)",
+  "dims3d": [
+    320,
+    312,
+    320
+  ],
+  "object_bounds": [
+    27.232202529907227,
+    454.9339599609375,
+    0.00024900000425986946,
+    497.999755859375,
+    0.00025549999554641545,
+    478.962158203125
+  ],
+  "seconds_total": 635.0,
+  "finished": "2026-12-01 22:38:18",
+  "ok": true
+}

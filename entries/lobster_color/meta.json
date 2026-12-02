@@ -1,0 +1,98 @@
+{
+  "name": "lobster_color",
+  "base": "lobster",
+  "variant": "color",
+  "title": "Lobster in Resin",
+  "caption": "A lobster preserved in a block of resin. CT reveals its shell, claws and legs in fine detail.",
+  "category": "Nature",
+  "spacing": [
+    1,
+    1,
+    1.4
+  ],
+  "parts": {
+    "axial": {
+      "status": "ok",
+      "frames": 56,
+      "seconds": 11.8
+    },
+    "coronal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 20.0
+    },
+    "sagittal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 20.1
+    },
+    "turntable": {
+      "status": "ok",
+      "frames": 180,
+      "seconds": 329.0
+    },
+    "peel": {
+      "status": "ok",
+      "frames": 150,
+      "seconds": 274.3
+    },
+    "reveal": {
+      "status": "ok",
+      "frames": 120,
+      "seconds": 141.2
+    },
+    "still": {
+      "status": "ok",
+      "frames": 2,
+      "seconds": 21.7
+    }
+  },
+  "started": "2026-12-01 23:22:36",
+  "dims": [
+    301,
+    324,
+    56
+  ],
+  "array": "ImageFile",
+  "range": [
+    0.0,
+    255.0
+  ],
+  "opacity_lo": 62.0,
+  "opacity_hi": 211.669921875,
+  "air_level": 9.72005548741128,
+  "opacity_source": "colour bands (library_config.py)",
+  "legend": [
+    {
+      "label": "resin block",
+      "color": "#73b2ff",
+      "start": 62.0
+    },
+    {
+      "label": "lobster shell",
+      "color": "#ff6633",
+      "start": 127.0
+    },
+    {
+      "label": "densest shell (claws & joints)",
+      "color": "#fff299",
+      "start": 165.0
+    }
+  ],
+  "dims3d": [
+    297,
+    320,
+    55
+  ],
+  "object_bounds": [
+    21.283912658691406,
+    251.35125732421875,
+    26.326154708862305,
+    257.1848449707031,
+    2.8518873691558837,
+    69.87034149169921
+  ],
+  "seconds_total": 818.5,
+  "finished": "2026-12-01 23:36:15",
+  "ok": true
+}
