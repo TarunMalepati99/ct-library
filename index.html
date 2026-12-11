@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
+﻿<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What's Inside? CT Library</title>
 <style>
@@ -99,7 +99,7 @@ function drawGrid(){
     const grid = el('div', {className: 'grid'});
     items.forEach(s => {
       const v = s.variants.color || s.variants.gray, spin = v.parts[0];
-      const img = el('img', {src: v.poster || spin.thumb, alt: s.title, loading: 'lazy'});
+      const img = el('img', {src: spin.thumb || v.poster, alt: s.title, loading: 'lazy'});
       const th = el('div', {className: 'thumb'}, [img]);
       if (s.variants.color) th.append(el('span', {className: 'badge', textContent: 'Color'}));
       const card = el('button', {className: 'card', type: 'button'}, [th, el('h3', {textContent: s.title}), el('p', {textContent: s.caption})]);

@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's Inside? Stage</title>
+<style>
+/* A fixed 2880x1080 stage (24:9) scaled to fill any screen.
+   Left and right panels are 480 px each; the middle is the live gallery at 1920x1080 (16:9). */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:2880px;height:1080px;transform-origin:0 0;
+  display:grid;grid-template-columns:480px 1920px 480px;background:#101215;color:#f2f2f2;
+  font-family:"Segoe UI",Calibri,system-ui,sans-serif}
+.side{padding:44px 40px;display:flex;flex-direction:column;min-height:0}
+h1{font-family:Cambria,Georgia,"Times New Roman",serif;font-size:76px;line-height:1.02;margin:0 0 30px;letter-spacing:-.01em}
+.card{position:relative;border-radius:22px;overflow:hidden;background:#000}
+.card img{display:block;width:100%}
+.tag{position:absolute;left:22px;top:18px;font-size:15px;letter-spacing:.14em;font-weight:700;color:#f2a33a}
+.tag b{display:block;font-size:22px;letter-spacing:0;font-weight:500;color:#f2f2f2;margin-top:2px}
+.down{width:0;height:0;margin:10px auto;border-left:16px solid transparent;border-right:16px solid transparent;border-top:20px solid #f2a33a}
+.by{margin-top:auto;font-size:18px;color:#a3a9b3;line-height:1.45}
+.by strong{color:#f2f2f2;display:block}
+.home{margin-top:14px;align-self:flex-start;background:none;border:1px solid #3a3f47;color:#a3a9b3;border-radius:999px;
+  padding:6px 16px;font:inherit;font-size:16px;cursor:pointer}
+.home:hover{color:#f2f2f2;border-color:#f2a33a}
+main{position:relative;background:#8e9298}
+iframe{position:absolute;inset:0;width:1920px;height:1080px;border:0;display:block;background:#0b0c0f}
+h2{font-family:Cambria,Georgia,serif;font-size:40px;margin:0 0 22px}
+.steps{display:flex;flex-direction:column;flex:1;justify-content:space-between}
+.step{display:flex;gap:16px;align-items:flex-start;background:#1e2126;border:1px solid #3a3f47;border-radius:14px;padding:16px 18px}
+.n{flex:none;width:38px;height:38px;border-radius:50%;background:#f2a33a;color:#101215;font-weight:700;font-size:20px;
+  display:grid;place-items:center}
+.step h3{margin:0 0 4px;font-size:25px;font-weight:600}
+.step p{margin:0;font-size:18px;line-height:1.35;color:#a3a9b3}
+.arrow{width:0;height:0;margin:0 auto;border-left:12px solid transparent;border-right:12px solid transparent;border-top:14px solid #f2a33a}
+</style></head><body>
+<div id="stage">
+  <section class="side">
+    <h1>What's<br>Inside?</h1>
+    <div class="card"><img src="stage/teapot_outside.png" alt="Boston teapot from the outside">
+      <div class="tag">OUTSIDE<b>Boston teapot</b></div></div>
+    <div class="down"></div>
+    <div class="card"><img src="stage/teapot_cut_open.png" alt="Boston teapot cut open, a lobster inside">
+      <div class="tag">CUT OPEN<b>Boston teapot</b></div></div>
+    <div class="by"><strong>Tarun Malepati</strong>Scientific Visualization, Fall 2026<br>Indiana University</div>
+    <button class="home" id="home" title="Back to the gallery (G)">&#8634; Gallery</button>
+  </section>
+  <main><iframe id="site" src="index.html" title="What's Inside? gallery" allow="fullscreen; autoplay"></iframe></main>
+  <section class="side">
+    <h2>How it was made</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><h3>Data</h3><p>20 CT &amp; X-ray scans, Open SciVis Datasets, real voxel spacing</p></div></div>
+      <div class="arrow"></div>
+      <div class="step"><div class="n">2</div><div><h3>Transfer function</h3><p>Auto opacity from each histogram (Otsu); density colors for 8 scans</p></div></div>
+      <div class="arrow"></div>
+      <div class="step"><div class="n">3</div><div><h3>Render</h3><p>ParaView (pvpython) on IU Research Desktop at 2560&times;1440</p></div></div>
+      <div class="arrow"></div>
+      <div class="step"><div class="n">4</div><div><h3>Animate</h3><p>Spin, peel, cut open, and top / front / side slice sweeps</p></div></div>
+      <div class="arrow"></div>
+      <div class="step"><div class="n">5</div><div><h3>Encode &amp; check</h3><p>H.264 video (ffmpeg) and a QC contact sheet per run</p></div></div>
+      <div class="arrow"></div>
+      <div class="step"><div class="n">6</div><div><h3>Publish</h3><p>Gallery, full-screen viewer and slideshow on GitHub Pages</p></div></div>
+    </div>
+  </section>
+</div>
+<script>
+const stage = document.getElementById('stage'), site = document.getElementById('site');
+function fit(){
+  const s = Math.min(innerWidth / 2880, innerHeight / 1080);
+  stage.style.transform = 'translate(' + (innerWidth - 2880 * s) / 2 + 'px,' + (innerHeight - 1080 * s) / 2 + 'px) scale(' + s + ')';
+}
+addEventListener('resize', fit); fit();
+document.getElementById('home').onclick = () => { site.src = 'index.html'; };
+document.addEventListener('keydown', e => { if (e.key === 'g' || e.key === 'G') site.src = 'index.html'; });
+</script></body></html>
