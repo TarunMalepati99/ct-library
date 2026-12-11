@@ -21,6 +21,8 @@ h1{font-family:Cambria,Georgia,"Times New Roman",serif;font-size:76px;line-heigh
 .home{margin-top:14px;align-self:flex-start;background:none;border:1px solid #3a3f47;color:#a3a9b3;border-radius:999px;
   padding:6px 16px;font:inherit;font-size:16px;cursor:pointer}
 .home:hover{color:#f2f2f2;border-color:#f2a33a}
+.btns{display:flex;gap:10px;margin-top:14px}.btns .home{margin-top:0}
+body.fs .btns{opacity:.25}body.fs .btns:hover{opacity:1}
 main{position:relative;background:#8e9298}
 iframe{position:absolute;inset:0;width:1920px;height:1080px;border:0;display:block;background:#0b0c0f}
 h2{font-family:Cambria,Georgia,serif;font-size:40px;margin:0 0 22px}
@@ -41,7 +43,8 @@ h2{font-family:Cambria,Georgia,serif;font-size:40px;margin:0 0 22px}
     <div class="card"><img src="stage/teapot_cut_open.png" alt="Boston teapot cut open, a lobster inside">
       <div class="tag">CUT OPEN<b>Boston teapot</b></div></div>
     <div class="by"><strong>Tarun Malepati</strong>Scientific Visualization, Fall 2026<br>Indiana University</div>
-    <button class="home" id="home" title="Back to the gallery (G)">&#8634; Gallery</button>
+    <div class="btns"><button class="home" id="home" title="Back to the gallery (G)">&#8634; Gallery</button>
+    <button class="home" id="fs" title="Full screen (F)">&#x26F6; Full screen</button></div>
   </section>
   <main><iframe id="site" src="index.html" title="What's Inside? gallery" allow="fullscreen; autoplay"></iframe></main>
   <section class="side">
@@ -69,5 +72,12 @@ function fit(){
 }
 addEventListener('resize', fit); fit();
 document.getElementById('home').onclick = () => { site.src = 'index.html'; };
-document.addEventListener('keydown', e => { if (e.key === 'g' || e.key === 'G') site.src = 'index.html'; });
+function toggleFs(){ document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {}); }
+document.getElementById('fs').onclick = toggleFs;
+document.addEventListener('fullscreenchange', () => { document.body.classList.toggle('fs', !!document.fullscreenElement);
+  document.getElementById('fs').innerHTML = document.fullscreenElement ? '&#x2715; Exit full screen' : '&#x26F6; Full screen'; fit(); });
+document.addEventListener('keydown', e => {
+  if (e.key === 'g' || e.key === 'G') site.src = 'index.html';
+  else if (e.key === 'f' || e.key === 'F') toggleFs();
+});
 </script></body></html>

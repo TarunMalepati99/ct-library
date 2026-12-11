@@ -14,40 +14,40 @@
     "axial": {
       "status": "ok",
       "frames": 120,
-      "seconds": 35.4
+      "seconds": 36.7
     },
     "coronal": {
       "status": "ok",
       "frames": 120,
-      "seconds": 27.9
+      "seconds": 29.0
     },
     "sagittal": {
       "status": "ok",
       "frames": 120,
-      "seconds": 27.9
+      "seconds": 29.2
     },
     "turntable": {
       "status": "ok",
       "frames": 180,
-      "seconds": 74.0
+      "seconds": 233.4
     },
     "peel": {
       "status": "ok",
       "frames": 150,
-      "seconds": 60.7
+      "seconds": 201.5
     },
     "reveal": {
       "status": "ok",
       "frames": 120,
-      "seconds": 81.1
+      "seconds": 107.4
     },
     "still": {
       "status": "ok",
       "frames": 2,
-      "seconds": 47.3
+      "seconds": 37.6
     }
   },
-  "started": "2026-12-01 21:47:37",
+  "started": "2026-12-10 20:22:44",
   "dims": [
     512,
     512,
@@ -56,26 +56,26 @@
   "array": "ImageFile",
   "range": [
     0.0,
-    63536.0
+    4095.0
   ],
-  "opacity_lo": 4095.09375,
-  "opacity_hi": 63411.90625,
-  "air_level": 256.58941014284886,
-  "opacity_source": "auto (Otsu histogram)",
+  "opacity_lo": 1650.285,
+  "opacity_hi": 2448.81,
+  "air_level": 0.0,
+  "opacity_source": "manual",
   "dims3d": [
     320,
     320,
     226
   ],
   "object_bounds": [
-    8.633114899517386e-05,
-    172.66221850708007,
-    8.633114899517386e-05,
-    172.66221850708007,
-    9.000000136438757e-05,
-    179.99990844726562
+    6.495213456567765,
+    158.5894419491577,
+    30.85193958618164,
+    142.35161808465577,
+    9.600080490112305,
+    175.99990844726562
   ],
-  "seconds_total": 354.9,
-  "finished": "2026-12-01 21:53:32",
+  "seconds_total": 676.4,
+  "finished": "2026-12-10 20:34:01",
   "ok": true
 }
